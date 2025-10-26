@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1e1d35" />
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
+    <style>
+        
+        @keyframes floatAround {
+            0%   { transform: translate(0, 0); }
+            25%  { transform: translate(10px, -10px); }
+            50%  { transform: translate(0px, -20px); }
+            75%  { transform: translate(-10px, -10px); }
+            100% { transform: translate(0, 0); }
+        }
+
+        * {
+            -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+        }
+
+        .animate-floatAround {
+            animation: floatAround 4s ease-in-out infinite;
+        }
+
+        .gallery {
+            background: #EEE;
+        }
+
+        .gallery-cell {
+            width: 66%;
+            height: 200px;
+            margin-right: 10px;
+            background: #8C8;
+            counter-increment: gallery-cell;
+        }
+
+            
+        .gallery-cell:before {
+            display: block;
+            text-align: center;
+            content: counter(gallery-cell);
+            line-height: 200px;
+            font-size: 80px;
+            color: white;
+        }
+
+    </style>
+    
+    <title>Document</title>
+</head>
+<body>
+ 
+
+    <!-- part one -->
+
+
+    <div class=" h-[90vh] bg-gradient-to-b from-[#1e1d35] to-[#181827]">
+        <nav class="flex justify-between pt-5 ">
+            <img src="images/logo.png" alt="NextGen Logo" class="size-1/10 ml-14">
+            <ul class="flex text-white items-center">
+                <li class="mr-10 hover:bg-white hover:text-black hover:rounded-md px-3 transition-all duration-250"><a href="#">Home</a></li>
+                <li class="mr-10 hover:bg-white hover:text-black hover:rounded-md px-3 transition-all duration-250"><a href="#">About</a></li>
+                <li class="mr-10 hover:bg-white hover:text-black hover:rounded-md px-3 transition-all duration-250"><a href="#">Contact</a></li>
+                <li class="mr-10 hover:bg-white hover:text-black hover:rounded-md px-3 transition-all duration-250"><a href="#">Features</a></li>
+            </ul>
+        </nav>
+        <div class="flex justify-around mt-20">
+            
+            <div class="text-white mt-20">
+                <h1 class="text-6xl font-semibold font-[Roboto] leading-40">Welcome to NextGen</h1>
+                <p class="max-w-2xl text-lg">Discover the future of technology. At NextGen, we offer the latest in cutting-edge gadgets, smart devices, and tech accessories designed to make life smarter, faster, and more connected.</p>
+                <button class=" bg-amber-50 text-black rounded-2xl px-3 py-1 hover:scale-105 transition-transform duration-200 hover:bg-amber-400 hover:text-white  mt-4">Order Now</button>
+                <button class="border border-amber-300 text-amber-300 rounded-2xl px-3 py-1 ml-4 hover:bg-amber-300 hover:text-black hover:scale-105 transition duration-200 mt-4">Learn More</button>
+            </div>
+
+            <img src="images/metaverse.png" alt="" class="size-1/2 object-contain animate-floatAround">
+            
+        </div>
+        
+    </div>
+
+
+    <!-- part two -->
+
+
+    <div class="h-[80vh] bg-[#181827] text-white">
+        <div class="flex flex-col items-center">
+            <h1 class="font-semibold font-[Roboto] text-6xl text-center leading-40">Who We Are</h1>
+            <p class="text-center max-w-2xl text-lg">NextGen is a forward-thinking tech company dedicated to bringing tomorrow’s innovations to your doorstep. Whether you're a tech enthusiast, a business, or just someone looking for reliable modern solutions — we’ve got you covered.</p>
+        </div>
+        <div class="gallery js-flickity mt-20"
+            data-flickity-options='{ "wrapAround": true }'>
+            <div class="gallery-cell"><img src="images/team/1.jpg" alt=""></div>
+            <div class="gallery-cell"><img src="images/team/2.jpg" alt=""></div>
+            <div class="gallery-cell"><img src="images/team/3.jpg" alt=""></div>
+            <div class="gallery-cell"><img src="images/team/4.jpg" alt=""></div>
+        </div>
+    </div>
+
+
+    <!-- part three -->
+
+
+    <div class="h-[130vh] bg-gradient-to-b from-slate-900 via-gray-800 to-gray-900 text-white">
+       <h1 class="font-semibold font-[Roboto] text-6xl text-center leading-40">Our Products</h1>
+        <div class="flex justify-around mt-20 text-white">
+            <div class=" w-70 rounded aspect-square flex flex-col justify-between ">
+                <h1 class="text-3xl font-bold">AirBuds</h1>
+                <p class="">Experience true wireless freedom. NextGen AirBuds deliver rich sound,
+                sleek design, and all-day comfort — perfect for life on the move.
+            </p>
+            </div>
+            <div class=" text-white w-70 rounded-2xl aspect-square shadow-[0_12px_32px_rgba(255,255,255,0.05)] hover:scale-105 duration-200"><img src="images/products/earphones/sai-abhinivesh-burla-zRTe1gTQk34-unsplash.jpg" class="rounded-2xl size-fit" alt=""></div>
+            <div class=" text-white w-70 rounded-2xl aspect-square shadow-[0_12px_32px_rgba(255,255,255,0.05)] hover:scale-105 duration-200"><img src="images/products/earphones/yogesh-phuyal-NBP7p4qWzYs-unsplash.jpg" class="rounded-2xl size-fit " alt=""></div>
+            <div class=" text-white w-70 rounded-2xl aspect-square shadow-[0_12px_32px_rgba(255,255,255,0.05)] hover:scale-105 duration-200"><img src="images/products/earphones/yuhaimedia-HuTUDQqr88c-unsplash.jpg" class="rounded-2xl size-fit" alt=""></div>
+        </div>
+
+
+        <div class="flex justify-around mt-20 text-white">
+            <div class="w-70 rounded-2xl aspect-square shadow-[0_12px_32px_rgba(255,255,255,0.05)] hover:scale-105 duration-200"><img src="images/products/smartwatch/1.jpg" class="rounded-2xl size-fit" alt=""></div>
+            <div class="w-70 rounded-2xl aspect-square shadow-[0_12px_32px_rgba(255,255,255,0.05)] hover:scale-105 duration-200"><img src="images/products/smartwatch/2.jpg" class="rounded-2xl size-fit" alt=""></div>
+             <div class="w-70 rounded aspect-square flex flex-col justify-between ">
+                <h1 class="text-3xl font-bold">Smart Watches</h1>
+                <p class="">Stay connected in style. <br> NextGen Smart Watches combine elegant design with powerful features 
+                    — track your health, receive notifications, and stay in control wherever you go.
+                </p>
+            </div>
+            <div class="w-70 rounded-2xl aspect-square shadow-[0_12px_32px_rgba(255,255,255,0.05)] hover:scale-105 duration-200"><img src="images/products/smartwatch/3.jpg" class="rounded-2xl size-fit" alt=""></div>
+        </div>
+    </div>
+
+
+    <!-- part four -->
+
+
+    <div class="h-[100vh] bg-gradient-to-b from-gray-900 to-slate-900">
+        <div class="ml-20 text-white">
+            <h2 class=" text-xl font-bold">Testimonials</h2>
+            <h1 class="font-semibold font-[Roboto] text-6xl leading-40">What Our Customers Say</h1>
+            <div class="border-t-1 max-w-3xl"></div>
+        </div>
+
+        <div class="mt-20">
+            <div class="flex justify-evenly ml-15 mr-15 text-white">
+                <div class="bg-gradient-to-b from-gray-700 to-slate-900 aspect-square w-80 h-100 rounded-3xl flex flex-col justify-evenly">
+                    <img src="images/icons/1.png" alt="" class="w-15 h-15 object-contain ml-10 rounded-full bg-black border-2">
+                    <div class="max-w-240 max-h-192">
+                        <p class="ml-10 text-justify mr-10 font-[Pacifico]">"These earbuds are awesome! The sound quality is crystal clear, and they fit super comfortably — I can wear them all day without any issues. The battery life lasts way longer than I expected, and the Bluetooth connection is rock solid. Definitely worth every penny!"</p>
+                    </div>
+                    <p class="ml-10">John Walker</p>
+                </div>
+
+                <div class="bg-gradient-to-b from-gray-700 to-slate-900 aspect-square w-80 h-100 rounded-3xl flex flex-col justify-evenly">
+                    <img src="images/icons/2.png" alt="" class="w-15 h-15 object-contain ml-10 rounded-full bg-black border-2">
+                    <div class="w-[320px] h-[192px]">
+                        <p class=" ml-10 text-justify mr-10 font-[Pacifico]">"This smartwatch is a game changer! The notifications
+                            are super handy, battery lasts all day, and the fitness tracking
+                            is pretty accurate. Plus, it looks sleek on the wrist."</p>
+                    </div>
+                    <p class="ml-10">Sarah Smith</p>
+                </div>
+
+                <div class="bg-gradient-to-b from-gray-700 to-slate-900 aspect-square w-80 h-100 rounded-3xl flex flex-col justify-evenly">
+                    <img src="images/icons/3.png" alt="" class="w-15 h-15 object-contain ml-10 rounded-full bg-black border-2">
+                    <div class="w-[320px] h-[192px]">
+                        <p class="ml-10 text-justify mr-10 font-[Pacifico]">"These earbuds blew me away! Crystal clear sound, solid bass,
+                             and they stay in my ears no matter what. Great for workouts or just chilling."</p>
+                    </div>
+                    <p class="ml-10">Ahmad AbdulMohammad</p>
+                </div>
+
+                <div class="bg-gradient-to-b from-gray-700 to-slate-900 aspect-square w-80 h-100 rounded-3xl flex flex-col justify-evenly">
+                    <img src="images/icons/4.png" alt="" class="w-15 h-15 object-contain ml-10 rounded-full bg-amber-50 border-2">
+                    <div class="w-[320px] h-[192px]">
+                        <p class="ml-10 text-justify mr-10 font-[Pacifico]">"This keyboard feels amazing to type on — the keys are responsive and
+                             have a nice tactile click without being too loud. Perfect for work and gaming sessions!"</p>
+                    </div>
+                    <p class="ml-10">Simon Diaz</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- part five -->
+
+        <footer class="h-[80vh] flex justify-center items-center bg-gradient-to-b to-slate-900  from-gray-900">
+            <div class="bg-slate-700/30 backdrop-blur-sm w-280 h-90 rounded-4xl flex justify-around mt-30">
+                <div class="max-w-sm mt-10">
+                    <h2 class=""><img src="images/logo.png" alt="" class="size-1/2"></h2>
+                    <p class="mt-10 text-white">Empowering your digital future with cutting-edge tech solutions and stylish gadgets.</p>
+                    
+                    <div class="flex justify-between max-w-40 mt-10">
+                        <a href="#"><img src="images/socialmedia/insta.png" alt="" class="w-8 h-8"></a>
+                        <a href="#"><img src="images/socialmedia/twitt.png" alt="" class="w-8 h-8"></a>
+                        <a href="#"><img src="images/socialmedia/whats.png" alt="" class="w-8 h-8"></a>
+                    </div>
+                </div>
+
+                <div class="max-w-sm mt-10 text-white">
+                    <h3>Quick Links</h3>
+                    <ul class="mt-10">
+                        <li class="mt-10"><a href="#">Home</a></li>
+                        <li class="mt-5"><a href="#">About</a></li>
+                        <li class="mt-5"><a href="#">Contact</a></li>
+                        <li class="mt-5"><a href="#">Features</a></li>
+                    </ul>
+                </div>
+
+                <div class="max-w-sm mt-10 text-white">
+                    <h1>Contact</h1>
+                    <p class="mt-10">Email: info@nextgen.com</p>
+                    <p class="mt-5">Phone: +1 (210) 456-7890</p>
+                </div>
+
+                
+            </div>
+        </footer>
+
+    </div>
+   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/flickity@2/dist/flickity.pkgd.min.js"></script>
+    <script>
+        
+        (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="Xq1Dp8AnXWa9_np2KjvDP";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+
+    </script>
+</body>
+</html>
